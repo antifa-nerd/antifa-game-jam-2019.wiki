@@ -1,11 +1,13 @@
 # Da video di extra credits
 [https://www.youtube.com/watch?v=UC22ZF21Llk](https://www.youtube.com/watch?v=UC22ZF21Llk)
+[https://www.youtube.com/watch?v=6vJNqseX-rs](https://www.youtube.com/watch?v=6vJNqseX-rs)
 
 Action: agire, utilizzare la propria superiorità rispetto alle ondate di nemici
 stealth: aspettare, superare le avversità con l'ingegno nonostante ci si trovi in svantaggio
 
 Punishment per il fallimento: renderlo interessante; e.g., se c’è un’attesa prima di riprovare (nemici in stato di allerta), fare sì che questa attesa non consista semplicemente nello stare fermi in un angolo per tot secondi
 Permettere fast iteration dei tentativi di soluzione da parte del giocatore (vedi sotto anche le heresies)
+Rendere l'attesa parte del puzzle: ovvero analizzare gli elementi presenti
 
 # Da Stealth Game History
 [https://www.youtube.com/watch?v=15nf5S_w0SA](https://www.youtube.com/watch?v=15nf5S_w0SA)
