@@ -19,6 +19,7 @@ Nemici/meccaniche dei livelli:
 - fascisti che pattugliano (cono di visibilità, se ci entri vieni beccato e rischi che ti sparino... o peggio, in fondo sei una donna...)
 - gente che ti conosce, sa chi sei, e potrebbe dare l'allarme, attirando i fasci
 - posti di blocco (?)
+- folle in cui confondersi
 - se vieni beccata:
   - dialogo timed in cui devi beccare le risposte giuste (a seconda di chi hai davanti) per riuscire a sfuggire dalla cattura e quindi dal fine livello (preferibile quindi se si ha upgradato molto le capacità dialettiche)
   - oppure puoi cercare di fuggire in un luogo "sicuro" e che quindi l'atmosfera si calmi (preferibile quindi se si ha upgradato molto robe tipo la bici e le capacità di nascondersi)
