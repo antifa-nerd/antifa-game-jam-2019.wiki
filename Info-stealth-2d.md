@@ -1,6 +1,6 @@
 # Da video di extra credits
-[https://www.youtube.com/watch?v=UC22ZF21Llk](https://www.youtube.com/watch?v=UC22ZF21Llk)
-[https://www.youtube.com/watch?v=6vJNqseX-rs](https://www.youtube.com/watch?v=6vJNqseX-rs)
+* [https://www.youtube.com/watch?v=UC22ZF21Llk](https://www.youtube.com/watch?v=UC22ZF21Llk)
+* [https://www.youtube.com/watch?v=6vJNqseX-rs](https://www.youtube.com/watch?v=6vJNqseX-rs)
 
 Action: agire, utilizzare la propria superiorità rispetto alle ondate di nemici
 stealth: aspettare, superare le avversità con l'ingegno nonostante ci si trovi in svantaggio
@@ -10,10 +10,10 @@ Permettere fast iteration dei tentativi di soluzione da parte del giocatore (ved
 Rendere l'attesa parte del puzzle: ovvero analizzare gli elementi presenti
 
 # Da Stealth Game History
-[https://www.youtube.com/watch?v=15nf5S_w0SA](https://www.youtube.com/watch?v=15nf5S_w0SA)
-[https://www.youtube.com/watch?v=XpemMQjPfcI](https://www.youtube.com/watch?v=XpemMQjPfcI)
-[https://www.youtube.com/watch?v=BiMFujXGEuk](https://www.youtube.com/watch?v=BiMFujXGEuk)
-e articolo gamasutra: [https://www.gamasutra.com/view/news/182368/Mark_of_the_Ninjas_five_stealth_design_rules.php](https://www.gamasutra.com/view/news/182368/Mark_of_the_Ninjas_five_stealth_design_rules.php)
+* [https://www.youtube.com/watch?v=15nf5S_w0SA](https://www.youtube.com/watch?v=15nf5S_w0SA)
+* [https://www.youtube.com/watch?v=XpemMQjPfcI](https://www.youtube.com/watch?v=XpemMQjPfcI)
+* [https://www.youtube.com/watch?v=BiMFujXGEuk](https://www.youtube.com/watch?v=BiMFujXGEuk)
+* e articolo gamasutra: [https://www.gamasutra.com/view/news/182368/Mark_of_the_Ninjas_five_stealth_design_rules.php](https://www.gamasutra.com/view/news/182368/Mark_of_the_Ninjas_five_stealth_design_rules.php)
 
 Tipici stati dei nemici: passive (giro programmato), suspicious (intermedio), active (ti hanno localizzato, si muovono verso di te e/o agiscono esplicitamente per eliminarti)
 
