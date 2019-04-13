@@ -18,6 +18,7 @@ upgrade:
 - devi rimanere più tempo nel cono di visione per essere beccata
 
 Dialogue system: postponed
+
 Entrare negli edifici: postpones
 
 # Art
