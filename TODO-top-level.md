@@ -19,6 +19,6 @@ upgrade:
 
 Dialogue system: postponed
 
-Entrare negli edifici: postpones
+Entrare negli edifici: postponed
 
 # Art
