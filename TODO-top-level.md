@@ -17,7 +17,9 @@ upgrade:
 - andare più in fretta
 - devi rimanere più tempo nel cono di visione per essere beccata
 
-Dialogue system: Controlla come funziona Yarn (https://github.com/InfiniteAmmoInc/Yarn)
+Dialogue system: Controlla come funziona Yarn 
+https://github.com/InfiniteAmmoInc/Yarn
+ https://www.secretlab.com.au/yarnspinner
 
 Entrare negli edifici: postponed
 
