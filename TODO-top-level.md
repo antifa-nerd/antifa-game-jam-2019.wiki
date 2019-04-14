@@ -17,7 +17,7 @@ upgrade:
 - andare più in fretta
 - devi rimanere più tempo nel cono di visione per essere beccata
 
-Dialogue system: postponed
+Dialogue system: Controlla come funziona Yarn (https://github.com/InfiniteAmmoInc/Yarn)
 
 Entrare negli edifici: postponed
 
